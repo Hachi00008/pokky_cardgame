@@ -1,0 +1,309 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 80,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rare_attack_card",
+                                "item_name": ["",{
+                                    "text": "[R]攻撃カード",
+                                    "color": "green"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 80,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rare_guard_card",
+                                "item_name": ["",{
+                                    "text": "[R]防御カード",
+                                    "color": "green"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 80,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rare_trap_card",
+                                "item_name": ["",{
+                                    "text": "[R]トラップカード",
+                                    "color": "green"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 70,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rr_attack_card",
+                                "item_name": ["",{
+                                    "text": "[RR]攻撃カード",
+                                    "color": "aqua"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 70,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rr_guard_card",
+                                "item_name": ["",{
+                                    "text": "[RR]防御カード",
+                                    "color": "aqua"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 70,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/rr_trap_card",
+                                "item_name": ["",{
+                                    "text": "[RR]トラップカード",
+                                    "color": "aqua"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 35,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/sr_attack_card",
+                                "item_name": ["",{
+                                    "text": "[SR]攻撃カード",
+                                    "color": "light_purple"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 35,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/sr_guard_card",
+                                "item_name": ["",{
+                                    "text": "[SR]防御カード",
+                                    "color": "light_purple"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 35,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/sr_trap_card",
+                                "item_name": ["",{
+                                    "text": "[SR]トラップカード",
+                                    "color": "light_purple"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 10,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/ssr_attack_card",
+                                "item_name": ["",{
+                                    "text": "[SSR]攻撃カード",
+                                    "color": "gold"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 10,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/ssr_guard_card",
+                                "item_name": ["",{
+                                    "text": "[SSR]防御カード",
+                                    "color": "gold"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 10,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/ssr_trap_card",
+                                "item_name": ["",{
+                                    "text": "[SSR]トラップカード",
+                                    "color": "gold"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/uar_attack_card",
+                                "item_name": ["",{
+                                    "text": "[UAR]攻撃カード",
+                                    "color": "red"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/uar_guard_card",
+                                "item_name": ["",{
+                                    "text": "[UAR]防御カード",
+                                    "color": "red"
+                                }]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "repeating_command_block",
+                    "weight": 1,
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "death_protection": {},
+                                "max_stack_size": 1,
+                                "custom_data": {"card":true},
+                                "item_model": "pcg:first/uar_trap_card",
+                                "item_name": ["",{
+                                    "text": "[UAR]トラップカード",
+                                    "color": "red"
+                                }]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

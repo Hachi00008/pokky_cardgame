@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "pack_use":{
+            "trigger": "using_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "custom_data": "{card_pack:\"first\"}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "pcg:player/open/first"
+    }
+}

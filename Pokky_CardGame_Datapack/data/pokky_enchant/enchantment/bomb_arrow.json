@@ -1,0 +1,48 @@
+{
+    "description": {
+        "translate": "pokky_enchant:bomb_arrow"
+    },
+    "max_cost": {
+        "base": 25,
+        "per_level_above_first": 3
+    },
+    "min_cost": {
+        "base": 20,
+        "per_level_above_first": 2
+    },
+    "anvil_cost": 10,
+    "max_level": 1,
+    "slots": [
+        "hand"
+    ],
+    "supported_items": [
+        "bow"
+    ],
+    "weight": 2,
+    "effects": {
+        "hit_block": [
+            {
+                "effect": {
+                    "type": "explode",
+                    "radius": 2,
+                    "large_particle": {
+                        "type": "explosion_emitter"
+                    },
+                    "small_particle": {
+                        "type": "explosion"
+                    },
+                    "sound": "entity.generic.explode",
+                    "create_fire": false,
+                    "damage_type": "explosion",
+                    "block_interaction": "tnt"
+                }
+            },
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "pokky_enchant:arrow_kill"
+                }
+            }
+        ]
+    }
+}

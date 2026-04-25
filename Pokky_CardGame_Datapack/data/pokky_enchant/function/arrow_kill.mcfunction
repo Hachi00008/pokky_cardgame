@@ -1,0 +1,1 @@
+execute if entity @s[type=#arrows] run kill @s
